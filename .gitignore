@@ -1,1 +1,5 @@
 .venv
+
+# data
+simple-recommender/data/items_metadata.csv
+simple-recommender/data/raw_events.csv
